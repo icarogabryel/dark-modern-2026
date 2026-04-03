@@ -3,6 +3,7 @@
   "displayName": "Dark Modern 2026",
   "description": "Mix of VS Code's Dark Modern and Dark 2026 themes.",
   "version": "0.0.1",
+  "publisher": "IcaroGabryel",
   "repository": {
     "type": "git",
     "url": "https://github.com/icarogabryel/dark-modern-2026.git"
