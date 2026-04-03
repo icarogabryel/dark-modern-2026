@@ -1,0 +1,21 @@
+{
+  "name": "dark-modern-2026",
+  "displayName": "Dark Modern 2026",
+  "description": "Mix of VS Code's Dark Modern and Dark 2026 themes.",
+  "version": "0.0.1",
+  "engines": {
+    "vscode": "^1.110.0"
+  },
+  "categories": [
+    "Themes"
+  ],
+  "contributes": {
+    "themes": [
+      {
+        "label": "Dark Modern 2026",
+        "uiTheme": "vs-dark",
+        "path": "./themes/dark-modern-2026.json"
+      }
+    ]
+  }
+}
