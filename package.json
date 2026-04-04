@@ -2,7 +2,8 @@
   "name": "dark-modern-2026",
   "displayName": "Dark Modern 2026",
   "description": "Mix of VS Code's Dark Modern and Dark 2026 themes.",
-  "version": "0.0.1",
+  "icon": "icon.png",
+  "version": "1.0.0",
   "publisher": "IcaroGabryel",
   "repository": {
     "type": "git",
@@ -13,6 +14,25 @@
   },
   "categories": [
     "Themes"
+  ],
+  "keywords": [
+    "theme",
+    "vscode",
+    "vscode-theme",
+    "color-theme",
+    "dark-modern",
+    "dark-2026",
+    "dark-plus",
+    "dark-modern-2026",
+    "dark-2026-modern",
+    "dark-plus-2026",
+    "2026",
+    "dark",
+    "modern",
+    "plus",
+    "mix",
+    "icaro",
+    "gabryel"
   ],
   "contributes": {
     "themes": [
